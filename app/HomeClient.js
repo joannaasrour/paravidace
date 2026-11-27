@@ -163,7 +163,7 @@ export default function HomeClient({ projects, heroPhotos, aboutPhoto }) {
               <div className="srow"><h3>Architecture</h3><p>Concepts, layouts, interiors and shopfronts, through to permit drawings and 3D visuals.</p></div>
               <div className="srow"><h3>Engineering</h3><p>Structural design, electrical and mechanical coordination, and supervision on site.</p></div>
               <div className="srow"><h3>Contracting</h3><p>New construction, renovation, extensions, commercial fit-out and fine finishing.</p></div>
-              <div className="srow"><h3>Consultation</h3><p>Feasibility, budgets, tender advice and full project management.</p></div>
+              <div className="srow"><h3>Consultancy</h3><p>Feasibility, budgets, tender advice and full project management.</p></div>
             </div>
           </div>
         </section>

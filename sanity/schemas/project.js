@@ -1,7 +1,7 @@
 import { defineField, defineType, defineArrayMember } from 'sanity';
 
 const SECTORS = ['Retail', 'Restaurants', 'Supermarkets', 'Commercial', 'Residential'];
-const SERVICES = ['Architecture', 'Engineering', 'Contracting', 'Consultation'];
+const SERVICES = ['Architecture', 'Engineering', 'Contracting', 'Consultancy'];
 
 export default defineType({
   name: 'project',

@@ -15,7 +15,7 @@ export const HERO_PHOTOS = [
 export const ABOUT_PHOTO = '/img/store-round-window.jpg';
 
 // Projects. sector: Retail, Restaurants, Supermarkets, Commercial or Residential.
-// status: "Completed" or "Upcoming". services: any of Architecture, Engineering, Contracting, Consultation.
+// status: "Completed" or "Upcoming". services: any of Architecture, Engineering, Contracting, Consultancy.
 // img: "" shows a placeholder. gallery: extra photos shown on the project's page. logo: brand logo shown when there is no photo yet (logoBg: tile colour, optional).
 // A brand with several branches gets a "locations" list instead of one location:
 // each branch is { name: 'Branch name', img: '/img/photo.jpg', map: 'Google Maps link (optional)' }.
