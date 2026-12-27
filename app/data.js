@@ -4,6 +4,7 @@
 // Big slideshow at the top. pos = which part of the photo stays visible ("50% 50%" = centre).
 export const HERO_PHOTOS = [
   { src: '/img/pull-and-bear-souks-1.jpg', pos: '50% 62%' },
+  { src: '/img/starbucks-zalka-2.jpg', pos: '50% 55%' },
   { src: '/img/boggi-souks-3.jpg', pos: '50% 55%' },
   { src: '/img/stradivarius-souks-1.jpg', pos: '50% 60%' },
   { src: '/img/bershka-souks-1.jpg', pos: '50% 60%' },
@@ -20,6 +21,11 @@ export const ABOUT_PHOTO = '/img/store-round-window.jpg';
 // A brand with several branches gets a "locations" list instead of one location:
 // each branch is { name: 'Branch name', img: '/img/photo.jpg', map: 'Google Maps link (optional)' }.
 export const PROJECTS = [
+  {
+    name: 'Starbucks', location: 'Zalka', country: 'Lebanon', sector: 'Restaurants', status: 'Completed', services: [],
+    img: '/img/starbucks-zalka-1.jpg',
+    gallery: ['/img/starbucks-zalka-2.jpg', '/img/starbucks-zalka-3.jpg', '/img/starbucks-zalka-4.jpg', '/img/starbucks-zalka-5.jpg', '/img/starbucks-zalka-6.jpg', '/img/starbucks-zalka-7.jpg', '/img/starbucks-zalka-8.jpg', '/img/starbucks-zalka-9.jpg'], galleryTall: true,
+  },
   {
     name: 'Pull&Bear', country: 'Lebanon', sector: 'Retail', status: 'Completed', services: [], img: '/img/pull-and-bear-souks-1.jpg',
     locations: [
@@ -88,7 +94,6 @@ export const PROJECTS = [
     gallery: ['/img/boggi-souks-2.jpg', '/img/boggi-souks-3.jpg', '/img/boggi-souks-4.jpg', '/img/boggi-souks-5.jpg'],
   },
   { name: 'Oysho', location: 'City Centre Beirut', country: 'Lebanon', sector: 'Retail', status: 'Completed', services: [], img: '/img/oysho-city-centre.jpg' },
-  { name: 'Starbucks', location: 'Zalka', country: 'Lebanon', sector: 'Restaurants', status: 'Upcoming', services: [], img: '', logo: '/img/logo-starbucks.png' },
   { name: 'Luisa Spagnoli', location: 'Cyprus', country: '', sector: 'Retail', status: 'Upcoming', services: [], img: '', logo: '/img/logo-luisa-spagnoli.png' },
   { name: 'APM Monaco', location: 'Romania', country: '', sector: 'Retail', status: 'Upcoming', services: [], img: '', logo: '/img/logo-apm-monaco.png', logoBg: '#081631' },
 ];
@@ -117,7 +122,7 @@ export const whereOf = (p) => {
 
 // Home page selection: projects ticked "Show on the home page" in the admin panel, in their order.
 // Without any ticked, the Beirut Souks stores come first.
-const FIRST = ['Stradivarius', 'Boggi Milano', 'Mango', 'Pull&Bear', 'Bershka', 'Oysho', 'Salsa Jeans', 'Decathlon'];
+const FIRST = ['Starbucks', 'Stradivarius', 'Boggi Milano', 'Mango', 'Pull&Bear', 'Bershka', 'Oysho', 'Salsa Jeans', 'Decathlon'];
 export const rankOf = (p) => {
   if (p.featured) return typeof p.order === 'number' ? p.order : 50;
   const i = FIRST.indexOf(p.name);
