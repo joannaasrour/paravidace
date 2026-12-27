@@ -29,6 +29,9 @@ export const PROJECTS = [
     locations: [
       { name: 'Beirut Souks', img: '/img/pull-and-bear-souks-1.jpg' },
       { name: 'Le Mall Dbayeh', img: '/img/pull-and-bear.jpg' },
+      { name: 'Kaslik', img: '' },
+      { name: 'City Centre Beirut', img: '' },
+      { name: 'ABC Verdun', img: '' },
     ],
     gallery: ['/img/pull-and-bear-souks-2.jpg', '/img/pull-and-bear-souks-3.jpg', '/img/pull-and-bear-souks-4.jpg', '/img/pull-and-bear-souks-5.jpg'], galleryTall: true,
   },
