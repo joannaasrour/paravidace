@@ -68,7 +68,7 @@ export default async function ProjectPage({ params }) {
         {multi && (
           <div className="wrap">
             {withPhoto.length > 0 && (
-              <div className="photo-grid">
+              <div className={"photo-grid n" + Math.min(withPhoto.length, 3)}>
                 {withPhoto.map((l) => (
                   <article key={l.name} className="loc-card">
                     <Photo src={l.img} alt={`${p.name} ${l.name}`} />
