@@ -39,8 +39,9 @@ export const PROJECTS = [
     name: 'Bershka', thumb: '/img/bershka-souks-1.jpg', thumbPos: '50% 42%', country: 'Lebanon', sector: 'Retail', status: 'Completed', services: [], img: '/img/bershka-souks-1.jpg',
     locations: [
       { name: 'Beirut Souks', img: '/img/bershka-souks-1.jpg' },
-      { name: 'Le Mall Dbayeh', img: '/img/bershka.jpg' },
       { name: 'City Centre Beirut', img: '/img/bershka-city-centre.jpg' },
+      { name: 'Le Mall Dbayeh (2 projects)', img: '/img/bershka.jpg' },
+      { name: 'ABC Achrafieh', img: '' },
     ],
     gallery: ['/img/bershka-souks-2.jpg', '/img/bershka-souks-3.jpg', '/img/bershka-souks-4.jpg', '/img/bershka-souks-5.jpg'], galleryTall: true,
   },
