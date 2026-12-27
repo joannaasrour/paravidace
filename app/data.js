@@ -4,10 +4,8 @@
 // Big slideshow at the top. pos = which part of the photo stays visible ("50% 50%" = centre).
 export const HERO_PHOTOS = [
   { src: '/img/starbucks-zalka-2.jpg', pos: '50% 60%' },
-  { src: '/img/boggi-souks-4.jpg', pos: '55% 55%' },
   { src: '/img/mango-souks-5.jpg', pos: '50% 62%' },
   { src: '/img/bershka-souks-1.jpg', pos: '50% 45%' },
-  { src: '/img/boggi-souks-3.jpg', pos: '50% 55%' },
   { src: '/img/mango-souks-4.jpg', pos: '50% 60%' },
   { src: '/img/starbucks-zalka-4.jpg', pos: '50% 55%' },
 ];
