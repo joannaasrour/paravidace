@@ -2,7 +2,7 @@
 
 import Link from 'next/link';
 import { useEffect, useMemo, useState } from 'react';
-import { CONTACT, SECTOR_ORDER, slugOf, isMulti, coverOf, whereOf, rankOf } from './data';
+import { CONTACT, SECTOR_ORDER, slugOf, isMulti, coverOf, thumbOf, whereOf, rankOf } from './data';
 
 export function Mark({ width = 5, color = 'currentColor' }) {
   return (
@@ -138,7 +138,7 @@ export function ProjectCard({ p, shape = '' }) {
   return (
     <Link className="card linkcard" href={`/projects/${slugOf(p)}`}>
       <div className="ph-wrap">
-        <Photo src={coverOf(p)} alt={p.name} className={shape} />
+        <Photo src={thumbOf(p)} alt={p.name} className={shape} pos={p.thumb ? p.thumbPos : undefined} />
         {multi && <span className="count">{p.locations.length}<small>locations</small></span>}
       </div>
       <div className="cap">

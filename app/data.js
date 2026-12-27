@@ -3,17 +3,17 @@
 
 // Big slideshow at the top. pos = which part of the photo stays visible ("50% 50%" = centre).
 export const HERO_PHOTOS = [
-  { src: '/img/pull-and-bear-souks-1.jpg', pos: '50% 62%' },
-  { src: '/img/starbucks-zalka-2.jpg', pos: '50% 55%' },
+  { src: '/img/starbucks-zalka-2.jpg', pos: '50% 60%' },
+  { src: '/img/boggi-souks-4.jpg', pos: '55% 55%' },
+  { src: '/img/mango-souks-5.jpg', pos: '50% 62%' },
+  { src: '/img/bershka-souks-1.jpg', pos: '50% 45%' },
   { src: '/img/boggi-souks-3.jpg', pos: '50% 55%' },
-  { src: '/img/stradivarius-souks-1.jpg', pos: '50% 60%' },
-  { src: '/img/bershka-souks-1.jpg', pos: '50% 60%' },
-  { src: '/img/mango-souks-1.jpg', pos: '50% 55%' },
-  { src: '/img/decathlon-cyprus-1.jpg', pos: '50% 50%' },
+  { src: '/img/mango-souks-4.jpg', pos: '50% 60%' },
+  { src: '/img/starbucks-zalka-4.jpg', pos: '50% 55%' },
 ];
 
 // Photo in the About section.
-export const ABOUT_PHOTO = '/img/store-round-window.jpg';
+export const ABOUT_PHOTO = '/img/boggi-souks-5.jpg';
 
 // Projects. sector: Retail, Restaurants, Supermarkets, Commercial or Residential.
 // status: "Completed" or "Upcoming". services: any of Architecture, Engineering, Contracting, Consultancy.
@@ -22,12 +22,12 @@ export const ABOUT_PHOTO = '/img/store-round-window.jpg';
 // each branch is { name: 'Branch name', img: '/img/photo.jpg', map: 'Google Maps link (optional)' }.
 export const PROJECTS = [
   {
-    name: 'Starbucks', location: 'Zalka', country: 'Lebanon', sector: 'Restaurants', status: 'Completed', services: [],
+    name: 'Starbucks', thumb: '/img/starbucks-zalka-1.jpg', thumbPos: '50% 65%', location: 'Zalka', country: 'Lebanon', sector: 'Restaurants', status: 'Completed', services: [],
     img: '/img/starbucks-zalka-1.jpg',
     gallery: ['/img/starbucks-zalka-2.jpg', '/img/starbucks-zalka-3.jpg', '/img/starbucks-zalka-4.jpg', '/img/starbucks-zalka-5.jpg', '/img/starbucks-zalka-6.jpg', '/img/starbucks-zalka-7.jpg', '/img/starbucks-zalka-8.jpg', '/img/starbucks-zalka-9.jpg'], galleryTall: true,
   },
   {
-    name: 'Pull&Bear', country: 'Lebanon', sector: 'Retail', status: 'Completed', services: [], img: '/img/pull-and-bear-souks-1.jpg',
+    name: 'Pull&Bear', thumb: '/img/pull-and-bear-souks-4.jpg', thumbPos: '50% 55%', country: 'Lebanon', sector: 'Retail', status: 'Completed', services: [], img: '/img/pull-and-bear-souks-1.jpg',
     locations: [
       { name: 'Beirut Souks', img: '/img/pull-and-bear-souks-1.jpg' },
       { name: 'Le Mall Dbayeh', img: '/img/pull-and-bear.jpg' },
@@ -35,7 +35,7 @@ export const PROJECTS = [
     gallery: ['/img/pull-and-bear-souks-2.jpg', '/img/pull-and-bear-souks-3.jpg', '/img/pull-and-bear-souks-4.jpg', '/img/pull-and-bear-souks-5.jpg'], galleryTall: true,
   },
   {
-    name: 'Bershka', country: 'Lebanon', sector: 'Retail', status: 'Completed', services: [], img: '/img/bershka-souks-1.jpg',
+    name: 'Bershka', thumb: '/img/bershka-souks-1.jpg', thumbPos: '50% 42%', country: 'Lebanon', sector: 'Retail', status: 'Completed', services: [], img: '/img/bershka-souks-1.jpg',
     locations: [
       { name: 'Beirut Souks', img: '/img/bershka-souks-1.jpg' },
       { name: 'Le Mall Dbayeh', img: '/img/bershka.jpg' },
@@ -44,11 +44,11 @@ export const PROJECTS = [
     gallery: ['/img/bershka-souks-2.jpg', '/img/bershka-souks-3.jpg', '/img/bershka-souks-4.jpg', '/img/bershka-souks-5.jpg'], galleryTall: true,
   },
   {
-    name: 'Salsa Jeans', location: 'Le Mall Dbayeh', country: 'Lebanon', sector: 'Retail', status: 'Completed', services: [], img: '/img/salsa-jeans.jpg',
+    name: 'Salsa Jeans', thumb: '/img/salsa-jeans-4.jpg', thumbPos: '50% 60%', location: 'Le Mall Dbayeh', country: 'Lebanon', sector: 'Retail', status: 'Completed', services: [], img: '/img/salsa-jeans.jpg',
     gallery: ['/img/salsa-jeans-2.jpg', '/img/salsa-jeans-3.jpg', '/img/salsa-jeans-4.jpg', '/img/salsa-jeans-5.jpg'], galleryTall: true,
   },
   {
-    name: "Malik's", country: 'Lebanon', sector: 'Retail', status: 'Completed', services: [], img: '',
+    name: "Malik's", thumb: '/img/maliks-mansourieh.jpg', thumbPos: '55% 45%', country: 'Lebanon', sector: 'Retail', status: 'Completed', services: [], img: '',
     locations: [
       { name: 'Mansourieh', img: '/img/maliks-mansourieh.jpg' },
       { name: 'Naameh', img: '', map: 'https://maps.app.goo.gl/rfckfH9QEbBAp8Yo8' },
@@ -61,7 +61,7 @@ export const PROJECTS = [
     ],
   },
   {
-    name: 'LC Waikiki', country: 'Lebanon', sector: 'Retail', status: 'Completed', services: [], img: '/img/lc-waikiki.jpg',
+    name: 'LC Waikiki', thumb: '/img/lc-waikiki.jpg', thumbPos: '66% 50%', country: 'Lebanon', sector: 'Retail', status: 'Completed', services: [], img: '/img/lc-waikiki.jpg',
     locations: [
       { name: 'City Centre Beirut', img: '' },
       { name: 'Hamra', img: '' },
@@ -72,28 +72,28 @@ export const PROJECTS = [
       { name: 'Le Mall', img: '' },
     ],
   },
-  { name: 'Miniso', location: 'ABC Verdun', country: 'Lebanon', sector: 'Retail', status: 'Completed', services: [], img: '/img/miniso.jpg' },
+  { name: 'Miniso', thumb: '/img/miniso-thumb.jpg', thumbPos: '50% 30%', location: 'ABC Verdun', country: 'Lebanon', sector: 'Retail', status: 'Completed', services: [], img: '/img/miniso.jpg' },
   {
-    name: 'Decathlon', location: 'Cyprus', country: '', sector: 'Retail', status: 'Completed', services: [],
+    name: 'Decathlon', thumb: '/img/decathlon-cyprus-5.jpg', thumbPos: '50% 50%', location: 'Cyprus', country: '', sector: 'Retail', status: 'Completed', services: [],
     img: '/img/decathlon-cyprus-1.jpg',
     gallery: ['/img/decathlon-cyprus-2.jpg', '/img/decathlon-cyprus-3.jpg', '/img/decathlon-cyprus-4.jpg', '/img/decathlon-cyprus-5.jpg'],
   },
   {
-    name: 'Mango', location: 'Beirut Souks', country: 'Lebanon', sector: 'Retail', status: 'Completed', services: [],
+    name: 'Mango', thumb: '/img/mango-souks-2.jpg', thumbPos: '50% 45%', location: 'Beirut Souks', country: 'Lebanon', sector: 'Retail', status: 'Completed', services: [],
     img: '/img/mango-souks-1.jpg',
     gallery: ['/img/mango-souks-2.jpg', '/img/mango-souks-3.jpg', '/img/mango-souks-4.jpg', '/img/mango-souks-5.jpg'], galleryTall: true,
   },
   {
-    name: 'Stradivarius', location: 'Beirut Souks', country: 'Lebanon', sector: 'Retail', status: 'Completed', services: [],
+    name: 'Stradivarius', thumb: '/img/stradivarius-souks-3.jpg', thumbPos: '50% 70%', location: 'Beirut Souks', country: 'Lebanon', sector: 'Retail', status: 'Completed', services: [],
     img: '/img/stradivarius-souks-1.jpg',
     gallery: ['/img/stradivarius-souks-2.jpg', '/img/stradivarius-souks-3.jpg', '/img/stradivarius-souks-4.jpg', '/img/stradivarius-souks-5.jpg'], galleryTall: true,
   },
   {
-    name: 'Boggi Milano', location: 'Beirut Souks', country: 'Lebanon', sector: 'Retail', status: 'Completed', services: [],
+    name: 'Boggi Milano', thumb: '/img/boggi-souks-1.jpg', thumbPos: '50% 60%', location: 'Beirut Souks', country: 'Lebanon', sector: 'Retail', status: 'Completed', services: [],
     img: '/img/boggi-souks-1.jpg',
     gallery: ['/img/boggi-souks-2.jpg', '/img/boggi-souks-3.jpg', '/img/boggi-souks-4.jpg', '/img/boggi-souks-5.jpg'],
   },
-  { name: 'Oysho', location: 'City Centre Beirut', country: 'Lebanon', sector: 'Retail', status: 'Completed', services: [], img: '/img/oysho-city-centre.jpg' },
+  { name: 'Oysho', thumb: '/img/oysho-city-centre.jpg', thumbPos: '50% 45%', location: 'City Centre Beirut', country: 'Lebanon', sector: 'Retail', status: 'Completed', services: [], img: '/img/oysho-city-centre.jpg' },
   { name: 'Luisa Spagnoli', location: 'Cyprus', country: '', sector: 'Retail', status: 'Upcoming', services: [], img: '', logo: '/img/logo-luisa-spagnoli.png' },
   { name: 'APM Monaco', location: 'Romania', country: '', sector: 'Retail', status: 'Upcoming', services: [], img: '', logo: '/img/logo-apm-monaco.png', logoBg: '#081631' },
 ];
@@ -112,6 +112,8 @@ export const CONTACT = {
 // ---------- helpers (no need to edit) ----------
 export const slugOf = (p) => p.slug || p.name.toLowerCase().replace(/&/g, ' and ').replace(/['’]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
 export const isMulti = (p) => Array.isArray(p.locations) && p.locations.length > 1;
+// small square photo on project cards (falls back to the main photo)
+export const thumbOf = (p) => p.thumb || coverOf(p);
 export const coverOf = (p) => p.img || (isMulti(p) && (p.locations.find((l) => l.img) || {}).img) || '';
 export const placeOf = (p) => (isMulti(p) ? `${p.locations.length} locations` : p.location);
 export const countryOf = (p) => p.country || (p.location === 'Cyprus' || p.location === 'Romania' ? p.location : '');
