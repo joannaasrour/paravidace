@@ -18,18 +18,26 @@ function Hero({ photos: HERO_PHOTOS }) {
   }, [n, tick]);
   const go = (d) => { setI((x) => (x + d + n) % n); setTick((t) => t + 1); };
   return (
-    <div className="hero" id="hero">
-      {HERO_PHOTOS.map((h, k) => (
-        <div key={k} className={'slide' + (k === i ? ' on' : '')}>
-          <Photo src={h.src} alt="Paravida CE project" label={'Main photo ' + (k + 1)} pos={h.pos} />
-        </div>
-      ))}
-      <div className="hero-copy">
+    <>
+      <div className="lead-top">
         <div className="wrap">
-          <div>
-            <h1>Built as one.</h1>
-            <div className="sub"><span>Lebanon</span><i /><span>Cyprus</span><i /><span>Romania</span><i /><span>30+ years</span></div>
+          <p className="kicker">Contracting &amp; Engineering</p>
+          <h1>Built as one.</h1>
+          <p className="lede">Architecture, engineering, contracting and consultancy for retail stores, restaurants, supermarkets and homes. One team, from the first drawing to handover.</p>
+          <div className="lead-cta">
+            <Link className="btn-solid" href="/projects">View our projects</Link>
+            <a className="btn-line" href={CONTACT.whatsapp} target="_blank" rel="noopener">WhatsApp us</a>
           </div>
+          <div className="sub"><span>Lebanon</span><i /><span>Cyprus</span><i /><span>Romania</span><i /><span>30+ years</span></div>
+        </div>
+      </div>
+      <div className="wrap">
+        <div className="hero" id="hero">
+          {HERO_PHOTOS.map((h, k) => (
+            <div key={k} className={'slide' + (k === i ? ' on' : '')}>
+              <Photo src={h.src} alt="Paravida CE project" label={'Main photo ' + (k + 1)} pos={h.pos} />
+            </div>
+          ))}
           {n > 1 && (
             <div className="counter">
               <span>{pad(i + 1)} / {pad(n)}</span>
@@ -41,7 +49,7 @@ function Hero({ photos: HERO_PHOTOS }) {
           )}
         </div>
       </div>
-    </div>
+    </>
   );
 }
 
@@ -126,7 +134,7 @@ function ContactLine({ label, value, placeholder, href, external = true }) {
 export default function HomeClient({ projects, heroPhotos, aboutPhoto }) {
   return (
     <>
-      <Header overHero />
+      <Header />
       <main id="top">
         <Hero photos={heroPhotos} />
 

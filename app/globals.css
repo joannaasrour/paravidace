@@ -426,3 +426,37 @@ footer .row { text-transform: none; letter-spacing: .12em; font-size: 11px }
   .detail-cta .btn-line { width: 100% }
 }
 footer .mark .wordmark .ce { width: auto; height: .74em; color: #fff }
+
+/* ---------- text-first opening ---------- */
+.lead-top { padding: calc(env(safe-area-inset-top, 0px) + clamp(140px, 15vw, 200px)) 0 clamp(40px, 5vw, 64px) }
+.lead-top .wrap { display: grid; gap: 26px; justify-items: start }
+.lead-top h1 { font-size: clamp(52px, 8.4vw, 132px); font-weight: 700; line-height: .95; letter-spacing: -.035em }
+.lead-top .lede { max-width: 34em; font-size: clamp(17px, 1.6vw, 21px); line-height: 1.6; color: #4A4744; font-weight: 400 }
+.lead-cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 6px }
+.lead-cta .btn-solid { margin: 0 }
+.lead-cta .btn-line { display: inline-flex; align-items: center; min-height: 54px; padding: 0 28px; width: auto }
+.lead-top .sub { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin-top: 10px; font-size: 11px; font-weight: 500; letter-spacing: .22em; text-transform: uppercase; color: var(--muted) }
+.lead-top .sub i { width: 4px; height: 4px; border-radius: 50%; background: var(--gold) }
+.hero { height: auto; min-height: 0; aspect-ratio: 16 / 8; overflow: hidden }
+.hero::after { background: linear-gradient(180deg, rgba(0,0,0,0) 60%, rgba(0,0,0,.35) 100%) }
+.hero .counter { position: absolute; right: 24px; bottom: 22px; z-index: 2; color: #fff; grid-auto-flow: column; align-items: center; gap: 18px }
+.intro { padding-top: clamp(80px, 10vw, 140px) }
+
+/* ---------- bold headlines ---------- */
+.title, .page-title { font-weight: 700; letter-spacing: -.03em }
+.srow h3 { font-weight: 600; letter-spacing: -.025em }
+.up-name { font-weight: 600; letter-spacing: -.02em }
+.detail-cta .title { font-weight: 700 }
+.menu li a { font-weight: 600; letter-spacing: -.015em }
+
+@media (max-width: 680px) {
+  .lead-top { padding-top: calc(env(safe-area-inset-top, 0px) + 118px); padding-bottom: 28px }
+  .lead-top .wrap { gap: 20px }
+  .lead-top h1 { font-size: 54px }
+  .lead-top .lede { font-size: 16px }
+  .lead-cta { display: grid; grid-template-columns: 1fr; width: 100% }
+  .lead-cta .btn-line { justify-content: center; width: 100% }
+  .lead-top .sub { font-size: 10px; letter-spacing: .16em; gap: 8px 10px; flex-wrap: nowrap; white-space: nowrap }
+  .hero { aspect-ratio: 4 / 5; height: auto; min-height: 0; margin: 0 -20px }
+  .hero .counter { right: 16px; bottom: 16px; left: auto; width: auto; justify-content: end }
+}
