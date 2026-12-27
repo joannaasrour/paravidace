@@ -103,8 +103,10 @@ export const CONTACT = {
   instagram: '@paravidace',
   phone: '+961 76 723 444',
   whatsapp: 'https://wa.me/96176723444',
-  email: 'daniel.srour@paravidagroup.com',
-  office: 'Bsalim, Mount Lebanon',
+  landline: '+961 4 723 444',
+  email: 'info@paravidagroup.com',
+  office: 'Para Vida Bldg, 6th floor, Bsalim, Metn, Lebanon',
+  map: 'https://www.google.com/maps/search/?api=1&query=Bsalim%2C%20Metn%2C%20Lebanon',
 };
 
 // ---------- helpers (no need to edit) ----------

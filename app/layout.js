@@ -1,8 +1,8 @@
 import './globals.css';
 
 export const metadata = {
-  title: 'Paravidace',
-  description: 'Paravidace builds commercial stores, restaurants, supermarkets and more all over Lebanon, and in Cyprus and Romania. 30+ years, 1000+ projects.',
+  title: 'Paravida CE · Contracting & Engineering',
+  description: 'Paravida CE builds commercial stores, restaurants, supermarkets and more all over Lebanon, and in Cyprus and Romania. 30+ years, 1000+ projects.',
 };
 
 export default function RootLayout({ children }) {

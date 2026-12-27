@@ -14,6 +14,27 @@ export function Mark({ width = 5, color = 'currentColor' }) {
   );
 }
 
+/* "PARAVIDA" + the C and E drawn as arcs, like the logo */
+export function Wordmark({ className = '' }) {
+  return (
+    <span className={'wordmark ' + className} aria-label="Paravida CE">
+      <span aria-hidden="true">PARAVIDA</span>
+      <svg className="ce" viewBox="0 0 176 100" fill="none" stroke="currentColor" strokeWidth="12" aria-hidden="true">
+        <path d="M80.4 16.6 A46 46 0 1 0 80.4 83.4" />
+        <path d="M168.4 16.6 A46 46 0 1 0 168.4 83.4" />
+        <path d="M112 50 H162" />
+      </svg>
+    </span>
+  );
+}
+
+const NAV = [
+  { href: '/projects', label: 'Projects' },
+  { href: '/#services', label: 'Services' },
+  { href: '/#about', label: 'About' },
+  { href: '/#contact', label: 'Contact' },
+];
+
 export function Photo({ src, alt, label = 'Photo', pos, className = '' }) {
   return (
     <div className={'ph ' + className}>
@@ -24,6 +45,7 @@ export function Photo({ src, alt, label = 'Photo', pos, className = '' }) {
 
 export function Header({ overHero = false }) {
   const [solid, setSolid] = useState(!overHero);
+  const [open, setOpen] = useState(false);
   useEffect(() => {
     if (!overHero) return;
     const hero = document.getElementById('hero');
@@ -32,34 +54,79 @@ export function Header({ overHero = false }) {
     window.addEventListener('scroll', on, { passive: true });
     return () => window.removeEventListener('scroll', on);
   }, [overHero]);
+  useEffect(() => {
+    document.body.style.overflow = open ? 'hidden' : '';
+    const esc = (e) => e.key === 'Escape' && setOpen(false);
+    window.addEventListener('keydown', esc);
+    return () => { document.body.style.overflow = ''; window.removeEventListener('keydown', esc); };
+  }, [open]);
+  const close = () => setOpen(false);
   return (
-    <header className={solid ? 'solid' : ''}>
+    <header className={(solid || open ? 'solid' : '') + (open ? ' open' : '')}>
       <div className="wrap nav">
-        <Link className="logo" href="/" aria-label="Paravidace home"><Mark />Paravidace</Link>
-        <ul>
-          <li><Link href="/projects">Projects</Link></li>
-          <li><Link href="/#services">Services</Link></li>
-          <li><Link href="/#about">About</Link></li>
-          <li><Link href="/#contact">Contact</Link></li>
+        <Link className="logo" href="/" aria-label="Paravida CE home" onClick={close}><Mark /><Wordmark /></Link>
+        <ul className="links">
+          {NAV.map((n) => <li key={n.href}><Link href={n.href}>{n.label}</Link></li>)}
         </ul>
+        <button type="button" className="burger" aria-label={open ? 'Close menu' : 'Open menu'} aria-expanded={open} onClick={() => setOpen((o) => !o)}>
+          <span /><span />
+        </button>
       </div>
+      {open && (
+        <nav className="menu" aria-label="Menu">
+          <div className="wrap">
+            <ul>
+              {NAV.map((n, k) => (
+                <li key={n.href}><Link href={n.href} onClick={close}><small>0{k + 1}</small>{n.label}</Link></li>
+              ))}
+            </ul>
+            <div className="menu-foot">
+              <a className="btn-solid" href={CONTACT.whatsapp} target="_blank" rel="noopener">WhatsApp us</a>
+              <a href={'tel:' + CONTACT.phone.replace(/\s/g, '')}>{CONTACT.phone}</a>
+              <a href={'mailto:' + CONTACT.email}>{CONTACT.email}</a>
+            </div>
+          </div>
+        </nav>
+      )}
     </header>
   );
 }
 
 export function Footer() {
+  const tel = (n) => 'tel:' + n.replace(/\s/g, '');
   return (
     <footer>
       <div className="wrap">
         <div className="mark">
           <Mark width={4} color="#D9C7A6" />
-          <div><b>Paravidace</b><span>Contracting &amp; Engineering</span></div>
+          <div><Wordmark /><span>Contracting &amp; Engineering</span></div>
+        </div>
+        <div className="foot-cols">
+          <div>
+            <p className="fk">Menu</p>
+            {NAV.map((n) => <Link key={n.href} href={n.href}>{n.label}</Link>)}
+          </div>
+          <div>
+            <p className="fk">Contact</p>
+            <a href={tel(CONTACT.phone)}>{CONTACT.phone}</a>
+            {CONTACT.landline && <a href={tel(CONTACT.landline)}>{CONTACT.landline}</a>}
+            <a href={'mailto:' + CONTACT.email}>{CONTACT.email}</a>
+          </div>
+          <div>
+            <p className="fk">Office</p>
+            <a href={CONTACT.map} target="_blank" rel="noopener">{CONTACT.office}</a>
+            <a href="https://www.instagram.com/paravidace/" target="_blank" rel="noopener">Instagram {CONTACT.instagram}</a>
+          </div>
         </div>
         <div className="row">
-          <span>© {new Date().getFullYear()} Paravidace</span>
-          <span>{CONTACT.phone} · {CONTACT.email}</span>
+          <span>© {new Date().getFullYear()} Paravida CE</span>
+          <span>Architecture · Engineering · Contracting · Consultancy</span>
         </div>
       </div>
+      <a className="fab" href={CONTACT.whatsapp} target="_blank" rel="noopener" aria-label="Message us on WhatsApp">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinejoin="round"/></svg>
+        <span>WhatsApp</span>
+      </a>
     </footer>
   );
 }
@@ -132,6 +199,7 @@ export function ProjectsIndex({ projects: PROJECTS }) {
           </div>
         )}
 
+        <p className="kicker index-title">Full list</p>
         <div className="index">
           <div className="index-head">
             <span>Project</span><span>Location</span><span>Type</span><span>Status</span>

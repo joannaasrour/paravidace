@@ -6,6 +6,7 @@ import { getContent } from '../../lib/content';
 export const revalidate = 60;
 export const dynamicParams = true;
 import { Header, Footer, Photo } from '../../components';
+import Gallery from '../../Gallery';
 
 export async function generateStaticParams() {
   const { projects: PROJECTS } = await getContent();
@@ -16,7 +17,7 @@ export async function generateMetadata({ params }) {
   const { projects: PROJECTS } = await getContent();
   const p = PROJECTS.find((x) => slugOf(x) === params.slug);
   if (!p) return {};
-  return { title: `${p.name} · Paravidace`, description: `${p.name}, ${whereOf(p)}. A ${p.sector.toLowerCase()} project by Paravidace.` };
+  return { title: `${p.name} · Paravida CE`, description: `${p.name}, ${whereOf(p)}. A ${p.sector.toLowerCase()} project by Paravida CE.` };
 }
 
 export default async function ProjectPage({ params }) {
@@ -53,9 +54,7 @@ export default async function ProjectPage({ params }) {
         )}
         {!multi && p.gallery?.length > 0 && (
           <div className="wrap">
-            <div className={'gallery-grid' + (p.galleryTall ? ' tall' : '')}>
-              {p.gallery.map((g, k) => <Photo key={g} src={g} alt={`${p.name}, photo ${k + 2}`} />)}
-            </div>
+            <Gallery images={p.gallery} alt={p.name} className={'gallery-grid' + (p.galleryTall ? ' tall' : '')} />
           </div>
         )}
         {!multi && !cover && p.logo && (
@@ -81,9 +80,7 @@ export default async function ProjectPage({ params }) {
             {p.gallery?.length > 0 && (
               <div className="branch-gallery">
                 <p className="kicker">Inside {p.galleryOf || p.locations[0].name}</p>
-                <div className={'gallery-grid flat' + (p.galleryTall ? ' tall' : '')}>
-                  {p.gallery.map((g, k) => <Photo key={g} src={g} alt={`${p.name}, interior ${k + 1}`} />)}
-                </div>
+                <Gallery images={p.gallery} alt={`${p.name}, inside`} className={'gallery-grid flat' + (p.galleryTall ? ' tall' : '')} />
               </div>
             )}
             {noPhoto.length > 0 && (

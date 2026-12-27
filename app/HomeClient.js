@@ -21,7 +21,7 @@ function Hero({ photos: HERO_PHOTOS }) {
     <div className="hero" id="hero">
       {HERO_PHOTOS.map((h, k) => (
         <div key={k} className={'slide' + (k === i ? ' on' : '')}>
-          <Photo src={h.src} alt="Paravidace project" label={'Main photo ' + (k + 1)} pos={h.pos} />
+          <Photo src={h.src} alt="Paravida CE project" label={'Main photo ' + (k + 1)} pos={h.pos} />
         </div>
       ))}
       <div className="hero-copy">
@@ -62,7 +62,7 @@ function SelectedWork({ projects: PROJECTS }) {
         )}
         {others.length > 0 && (
           <div className="also">
-            <p className="kicker">Also by Paravidace</p>
+            <p className="kicker">Also by Paravida CE</p>
             <ul>
               {others.map((p) => (
                 <li key={p.name}>
@@ -133,11 +133,11 @@ export default function HomeClient({ projects, heroPhotos, aboutPhoto }) {
         <div className="intro">
           <div className="wrap">
             <div className="left">
-              <p className="kicker">Paravidace</p>
+              <p className="kicker">Paravida CE</p>
               <h2>Spaces built to last.</h2>
             </div>
             <div className="right">
-              <p>Paravidace designs and builds commercial spaces across Lebanon, Cyprus and Romania: retail stores, restaurants, supermarkets and much more, along with private homes. International brands trust us to deliver their stores to their exact standards, on time.</p>
+              <p>Paravida CE designs and builds commercial spaces across Lebanon, Cyprus and Romania: retail stores, restaurants, supermarkets and much more, along with private homes. International brands trust us to deliver their stores to their exact standards, on time.</p>
               <p>We handle every project from the first drawing to handover, with architecture, engineering and construction under one roof. One team stays responsible for the whole job, so the space we draw is the space we deliver.</p>
               <Link className="go" href="/projects">Discover our work &rarr;</Link>
             </div>
@@ -170,13 +170,13 @@ export default function HomeClient({ projects, heroPhotos, aboutPhoto }) {
 
         <section id="about">
           <div className="wrap about">
-            <Photo src={aboutPhoto} alt="Paravidace project" />
+            <Photo src={aboutPhoto} alt="Paravida CE project" />
             <div className="body">
               <p className="kicker">The founder</p>
               <h2 className="title" style={{ fontSize: 'clamp(30px,3.6vw,50px)' }}>Three decades on site.</h2>
-              <p className="muted">Paravidace is led by its founder and CEO, who has spent more than thirty years designing and building across Lebanon, and now in Cyprus and Romania. Every project is followed personally, from the first meeting to the final inspection.</p>
+              <p className="muted">Paravida CE is led by its founder and CEO, Architect Daniel Srour, who has spent more than thirty years designing and building across Lebanon, and now in Cyprus and Romania. Every project is followed personally, from the first meeting to the final inspection.</p>
               <p className="muted">Because architecture, engineering and construction sit within one team, the vision drawn on paper is the one delivered on site.</p>
-              <div className="sign"><b>Founder &amp; CEO</b><span>Paravidace</span></div>
+              <div className="sign"><b>Architect Daniel Srour</b><span>Founder &amp; CEO</span></div>
             </div>
           </div>
         </section>
@@ -189,9 +189,10 @@ export default function HomeClient({ projects, heroPhotos, aboutPhoto }) {
               <a className="btn-line" href={CONTACT.whatsapp} target="_blank" rel="noopener">Message us on WhatsApp</a>
             </div>
             <div className="lines">
-              <ContactLine label="Phone / WhatsApp" value={CONTACT.phone} placeholder="+961 00 000 000" href={CONTACT.whatsapp} />
-              <ContactLine label="Email" value={CONTACT.email} placeholder="info@paravidace.com" href={CONTACT.email ? 'mailto:' + CONTACT.email : undefined} external={false} />
-              <ContactLine label="Office" value={CONTACT.office} placeholder="Address" />
+              <ContactLine label="Mobile / WhatsApp" value={CONTACT.phone} href={CONTACT.whatsapp} />
+              <ContactLine label="Office phone" value={CONTACT.landline} href={'tel:' + CONTACT.landline.replace(/\s/g, '')} external={false} />
+              <ContactLine label="Email" value={CONTACT.email} href={'mailto:' + CONTACT.email} external={false} />
+              <ContactLine label="Office" value={CONTACT.office} href={CONTACT.map} />
               <ContactLine label="Instagram" value={CONTACT.instagram} href="https://www.instagram.com/paravidace/" />
             </div>
           </div>
