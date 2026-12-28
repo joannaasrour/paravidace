@@ -533,3 +533,5 @@ footer .wrap { padding-block: 56px 32px; gap: 44px }
 .photo-grid.n1 { grid-template-columns: 1fr }
 .photo-grid.n1 .ph { aspect-ratio: 16 / 9 }
 @media (max-width: 520px) { .photo-grid.n2 { grid-template-columns: 1fr } .photo-grid .ph, .photo-grid.n2 .ph { aspect-ratio: 4 / 3 } }
+.lead-top h1 { font-size: clamp(42px, 5.8vw, 88px); line-height: 1.02; letter-spacing: -.035em; max-width: 12.5em; text-wrap: balance }
+@media (max-width: 680px) { .lead-top h1 { font-size: 40px; line-height: 1.05 } }

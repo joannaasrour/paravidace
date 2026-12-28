@@ -22,7 +22,7 @@ function Hero({ photos: HERO_PHOTOS }) {
       <div className="lead-top">
         <div className="wrap">
           <p className="kicker">Contracting &amp; Engineering</p>
-          <h1>Built as one.</h1>
+          <h1>Commercial spaces, designed and delivered.</h1>
           <p className="lede">Architecture, engineering, contracting and consultancy for retail stores, restaurants, supermarkets and homes. One team, from the first drawing to handover.</p>
           <div className="lead-cta">
             <Link className="btn-solid" href="/projects">View our projects</Link>
