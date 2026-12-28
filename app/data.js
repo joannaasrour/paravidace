@@ -20,7 +20,7 @@ export const ABOUT_PHOTO = '/img/boggi-souks-5.jpg';
 // each branch is { name: 'Branch name', img: '/img/photo.jpg', map: 'Google Maps link (optional)' }.
 export const PROJECTS = [
   {
-    name: 'Starbucks', thumb: '/img/starbucks-zalka-1.jpg', thumbPos: '50% 65%', location: 'Zalka', country: 'Lebanon', sector: 'Restaurants', status: 'Completed', services: [],
+    name: 'Starbucks', thumb: '/img/starbucks-zalka-front.jpg', thumbPos: '38% 50%', location: 'Zalka', country: 'Lebanon', sector: 'Restaurants', status: 'Completed', services: [],
     img: '/img/starbucks-zalka-1.jpg',
     gallery: ['/img/starbucks-zalka-2.jpg', '/img/starbucks-zalka-3.jpg', '/img/starbucks-zalka-4.jpg', '/img/starbucks-zalka-5.jpg', '/img/starbucks-zalka-6.jpg', '/img/starbucks-zalka-7.jpg', '/img/starbucks-zalka-8.jpg', '/img/starbucks-zalka-9.jpg'], galleryTall: true,
   },
